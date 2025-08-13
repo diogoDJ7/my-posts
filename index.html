@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scarle=0,1">
+    <title>sobre mim</title>   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <script src="links.js"></script>
+</head>
+
+<body>
+    <header>
+        <img src="https://cdn.pixabay.com/photo/2022/01/30/13/33/github-6980894_960_720.png" alt="GitHub Logo" class="github-logo">
+        <span>Sobre Diogo</span>
+        <div id="links-container"></div>
+        <script src="links.js"></script>
+    </header>
+</body>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #9a9ca098;
+  color: #111827;
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  height: 100vh;
+}
+
+header {
+  text-align: center;
+}
+
+header span {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+#links-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  width: 90%;
+  max-width: 320px;
+}
+
+#links-container a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%; 
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #6b7280; 
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+#links-container a i {
+  font-size: 1.2rem;
+  margin-right: 8px;
+  color: #d1d5db;
+}
+
+#links-container a:hover {
+  background-color: #4b5563;
+  transform: translateY(-2px);
+}
+
+#links-container a:active {
+  background-color: #374151;
+  transform: translateY(0);
+}
+
+.github-logo {
+  width: 120px;      
+  height: auto;
+  margin-bottom: 1rem;
+}
+</style>
+
+</html>
